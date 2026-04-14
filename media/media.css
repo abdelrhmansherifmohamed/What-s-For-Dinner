@@ -1,0 +1,139 @@
+@media (max-width: 500px){
+.nav-bar .right-side {
+  display: none;
+}
+
+.left{
+  width: 100%;
+}
+
+.right{
+    width: 100%;
+font-size: 10px;
+}
+
+.tips{
+  font-size: 10px;
+}
+
+
+.nav-pills{
+  font-size:12px ;
+flex-wrap: nowrap;
+display: flex;
+}
+.nav-item button{
+  /* background-color: aqua; */
+  width: 100%;
+  padding: 1px;
+}
+
+}
+
+
+
+@media (max-width: 768px){
+.nav-bar .right-side {
+display: none;
+}
+.left{
+  width: 100%;
+}
+.right{
+    width: 100%;
+
+}
+
+.tips{
+  font-size: 10px;
+}
+.nav-pills{
+  font-size:12px ;
+flex-wrap: nowrap;
+display: flex;
+}
+.nav-item button{
+  /* background-color: aqua; */
+  width: 100%;
+  padding: 1px;
+}
+
+
+
+}
+
+
+@media (max-width: 1024px){
+.nav-bar .right-side {
+width: 30% !important;
+align-self: center;
+}
+
+.left{
+  width: 100%;
+}
+.right{
+    width: 100%;
+
+}
+.handMade{
+  border-radius: 20px !important;
+  width: 95%;
+}
+
+.nav-pills{
+  font-size:12px ;
+flex-wrap: nowrap;
+display: flex;
+}
+.nav-item button{
+  /* background-color: aqua; */
+  width: 100%;
+  padding: 1px;
+}
+}
+@media (max-width: 1200px){
+.nav-bar .right-side {
+width: 30% !important;
+align-self: center;
+}
+.left{
+  width: 100%;
+}
+.right{
+    width: 100%;
+
+}
+.handMade{
+  border-radius: 20px !important;
+  width: 95%;
+
+}
+
+}
+@media (max-width: 1400px){
+/* .nav-bar .right-side {
+width: 30% !important;
+align-self: center;
+}
+.left{
+  width: 100%;
+}
+.right{
+    width: 100%;
+
+} */
+.handMade{
+  border-radius: 20px !important;
+  width: 95%;
+    left: 5px !important;
+
+font-size: 12px;
+}
+
+}
+
+
+
+
+

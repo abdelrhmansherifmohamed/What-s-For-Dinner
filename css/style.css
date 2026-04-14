@@ -1,0 +1,190 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+}
+
+span,
+a {
+  display: inline-block;
+}
+
+a {
+  text-decoration: none;
+}
+
+img {
+  width: 100%;
+}
+
+.primary-color {
+  color: #ff6900;
+}
+
+.primary-bg-color {
+  background-color: #ff6900;
+}
+
+
+.avatar-2 {
+  width: 15%;
+  border: 1px solid  #ff6900;
+}
+
+.clickable:hover {
+  cursor: pointer;
+  color: #ff6900;
+  transition: all 0.1s ease-in;
+}
+
+.hero-section{
+    background-color: #FFFBEA;
+}
+
+.left{
+  height: 700px;
+}
+
+.right{
+  background-color: #FFFFFF;
+  overflow:auto;
+    height: 700px;
+
+}
+
+.green{
+  color:#c8fedc ;
+}
+.light-green{
+  background-color: #c8fedc;
+}
+
+.light-blue{
+  background-color: #cce0fb;
+}
+
+.light-orange{
+  color: #fef6e4;
+}
+
+.share:hover{
+   cursor: pointer;
+  .light-orange{
+    color: #f1c087;
+   transition: all 0.1s ease-in-out;
+  }
+  
+}
+
+
+
+
+.nav-pills{
+--bs-nav-pills-link-active-bg: transparent;
+--bs-nav-pills-link-active-color: #F54A00;
+
+}
+
+.nav-pills .nav-link.active, .nav-pills .show>.nav-link {
+    color: var(--bs-nav-pills-link-active-color);
+    background-color: var(--bs-nav-pills-link-active-bg);
+    border-bottom: 2px solid #F54A00;
+}
+
+:root{
+--bs-link-color: #4d5c73;
+--bs-link-hover-color:#364153;
+--bs-border-radius: 0rem;
+}
+
+.list-of-recipe{
+background-color: #ff6900;
+padding: 2px 8px;
+margin-bottom: 15px;
+}
+
+.navs-taps{
+  width: 95%;
+}
+
+.nav-pills{
+  width: 90%;
+}
+
+.light-yellow{
+  background-color: #FFF9EB;
+}
+
+.yellow{
+color: #fdf2d8;
+}
+.instructions{
+  background-color: #ff6900;
+  padding: 10px 16px;
+
+}
+
+.light-white{
+  background-color: #e5e7eb41;
+}
+
+.light-orange{
+  color: #FFEDD4;
+}
+
+.blue{
+  color: #DBEAFE;
+}
+.red{
+  color: #FFE2E2;
+}
+.pink{
+  color: #E60076;
+}
+
+.tip{
+  border-left: 4px solid #FFB900;
+  border-radius: 20px;
+}
+
+.orange{
+  color: #E17100;
+}
+
+.try{
+  background: linear-gradient(90deg, #ff6800 0%, #ff5900 50%, #fb3034 100%);
+  padding: 12px 20px;
+}
+
+.try:hover{
+  background: linear-gradient(90deg, #cf4901 0%, #cf4901 100%);
+  border: 0px transparent solid;
+  transform: scale(1.040);
+  transition: all 0.1s ease-in-out;
+  box-shadow: #EBEBEB 0px 8px 8px;
+}
+
+
+.reviews{
+  top: 25px;
+  left: 25px;
+}
+
+.handMade{
+  top: 550px;
+  left: 15px;
+  padding: 20px 70px !important;
+}
+
+
+.warning{
+  border-left: 4px solid red;
+  background-color: #FEF2F2;
+ 
+}
+
